@@ -1443,6 +1443,9 @@ To better help you resolve this issue, please:
 I'll analyze the error and suggest potential solutions based on Aptos Move best practices.
 """
 
-if __name__ == "__main__":
-    # Run the server
+def main():
+    """Main entry point for the MCP server"""
     mcp.run()
+
+if __name__ == "__main__":
+    main()
